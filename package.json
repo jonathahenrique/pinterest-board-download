@@ -1,0 +1,10 @@
+{
+  "name": "pinterest-board-download",
+  "version": "1.0.0",
+  "description": "Skill: download all pins from a Pinterest board in high resolution",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "playwright-core": "^1.60.0"
+  }
+}

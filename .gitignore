@@ -1,0 +1,5 @@
+node_modules/
+.pinterest-state.json
+*.log
+.DS_Store
+Thumbs.db
